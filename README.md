@@ -7,7 +7,7 @@ Supports basic arithmetic (`+`, `-`, `*`, `/`), advanced functions (`sqrt`, `log
 
 ## Screenshot
 
-![Calculator Screenshot](images/screenshot.jpg)
+![Calculator Screenshot](images/Screenshot.jpg)
 
 ---
 
@@ -33,7 +33,7 @@ Supports basic arithmetic (`+`, `-`, `*`, `/`), advanced functions (`sqrt`, `log
 
 1. Clone the repo:
 ```bash
-git clone https://github.com/USERNAME/REPO_NAME.git
+git clone https://github.com/Parsa-sanaee/Calculator-PySide6.git
 cd REPO_NAME
 
 ## License
