@@ -1,0 +1,20 @@
+# PyInstaller builds
+dist/
+build/
+*.spec
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.env
+venv/
+.env
+
+# IDEs
+.vscode/
+.idea/
+
+# Executables
+*.exe
